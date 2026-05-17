@@ -1,0 +1,14 @@
+C:\Users\Administrator\Desktop\Exercicios-Struct\bin\Debug\net10.0\Exercicios-Struct.exe
+C:\Users\Administrator\Desktop\Exercicios-Struct\bin\Debug\net10.0\Exercicios-Struct.deps.json
+C:\Users\Administrator\Desktop\Exercicios-Struct\bin\Debug\net10.0\Exercicios-Struct.runtimeconfig.json
+C:\Users\Administrator\Desktop\Exercicios-Struct\bin\Debug\net10.0\Exercicios-Struct.dll
+C:\Users\Administrator\Desktop\Exercicios-Struct\bin\Debug\net10.0\Exercicios-Struct.pdb
+C:\Users\Administrator\Desktop\Exercicios-Struct\obj\Debug\net10.0\Exercicios-Struct.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\Exercicios-Struct\obj\Debug\net10.0\Exercicios-Struct.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\Exercicios-Struct\obj\Debug\net10.0\Exercicios-Struct.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\Exercicios-Struct\obj\Debug\net10.0\Exercicios-Struct.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\Exercicios-Struct\obj\Debug\net10.0\Exercicios-Struct.dll
+C:\Users\Administrator\Desktop\Exercicios-Struct\obj\Debug\net10.0\refint\Exercicios-Struct.dll
+C:\Users\Administrator\Desktop\Exercicios-Struct\obj\Debug\net10.0\Exercicios-Struct.pdb
+C:\Users\Administrator\Desktop\Exercicios-Struct\obj\Debug\net10.0\Exercicios-Struct.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\Exercicios-Struct\obj\Debug\net10.0\ref\Exercicios-Struct.dll
